@@ -1,0 +1,75 @@
+CRYPTOGRAPHY LAB - SAMPLE EXECUTION ANSWERS
+============================================
+
+S1 - Caesar Cipher
+Input:
+Enter message: HELLO
+Enter key: 3
+Output:
+Encrypted: KHOOR
+Decrypted: HELLO
+
+S2 - Monoalphabetic Cipher
+Input:
+Enter plaintext: HELLO
+Output:
+Encrypted: ITSSG
+Decrypted: HELLO
+
+S3 - Playfair Cipher
+Input:
+Enter key: MONARCHY
+Enter message: HELLO
+Output:
+Playfair Matrix:
+M O N A R
+C H Y B D
+E F G I K
+L P Q S T
+U V W X Z
+Encrypted: CFSUPM
+
+S4 - Hill Cipher
+Input:
+Enter 2x2 key matrix:
+3 3
+2 5
+Enter message: HI
+Output:
+Encrypted: TC
+
+S5 - Vigenere Cipher
+Input:
+Enter plaintext: HELLO
+Enter key: KEY
+Output:
+Encrypted: RIJVS
+Decrypted: HELLO
+
+S6 - RSA Algorithm
+Input:
+Enter message: HI
+Output:
+Public Key: (3, 187)
+Private Key: (107, 187)
+Encrypted: 183 57
+Decrypted: HI
+
+S7 - Diffie-Hellman Key Exchange
+Input:
+Enter client private key: 6
+Enter server private key: 15
+Output:
+Client public key: 8
+Server public key: 19
+Client shared key: 2
+Server shared key: 2
+Key exchange successful
+
+S8 - AES Algorithm
+Output:
+Original: welcome to ISE
+Encrypted: D3 F2 45 1D 74 95 B3 38 F2 9D AB C8 72 A4 83 7D
+Decrypted: welcome to ISE
+
+Note: RSA ciphertext above is corrected by modular exponentiation. AES output is for the exact 16-byte key and 16-byte input block in S8_AES.c.
